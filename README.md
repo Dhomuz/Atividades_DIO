@@ -1,5 +1,6 @@
 # Atividades_DIO
 Autor: Dyego Galvão Modesto
+OBS. a atividade foi desenvolvida na plataforma do Google Spreadsheets
 Aqui estão postas as atividades realizadas no DIO.
 
 ATIVIDADE DO CURSO ** Santander - Excel com Inteligência Artificial **
